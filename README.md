@@ -6,7 +6,7 @@ Systems software engineer with over 15 years of experience, specializing in **co
 
 **Contact**: [wvwwvwwv@me.com](mailto:wvwwvwwv@me.com)
 
-**Websites**: [GitHub](https://github.com/wvwwvwwv) | [Codeberg](https://codeberg.org/wvwwvwwv) | [DBLP](https://dblp.org/pid/181/5688.html)
+**Websites**: [GitHub](https://github.com/wvwwvwwv) | [DBLP](https://dblp.org/pid/181/5688.html)
 
 ## Professional Experience
 
@@ -39,5 +39,5 @@ Systems software engineer with over 15 years of experience, specializing in **co
 
 ## Publications & Contributions
 - [DBLP Profile](https://dblp.org/pid/181/5688.html).
-- Owner of [scc](https://codeberg.org/wvwwvwwv/scalable-concurrent-containers) (concurrent containers in Rust) and [sdd](https://codeberg.org/wvwwvwwv/scalable-delayed-dealloc) (epoch-based memory reclamation in Rust).
+- Owner of [scc](https://github.com/wvwwvwwv/scalable-concurrent-containers) (concurrent containers in Rust), [saa](https://github.com/wvwwvwwv/synchronous-and-asynchronous) (synchronization primitives) and [sdd](https://github.com/wvwwvwwv/scalable-delayed-dealloc) (epoch-based memory reclamation in Rust).
 - Open-source contributions to [Apache Spark](https://github.com/apache/spark).
